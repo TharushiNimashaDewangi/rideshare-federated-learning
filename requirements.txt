@@ -1,0 +1,8 @@
+# Extra deps for the federated-learning research module only.
+# Kept separate from rideshare_api/requirements.txt so the Cloud Run
+# deployment stays lean — this script is not part of the production API.
+#
+# scikit-learn, numpy, pandas, joblib are already pinned in
+# rideshare_api/requirements.txt; only matplotlib and openpyxl are new.
+matplotlib>=3.7
+openpyxl>=3.1

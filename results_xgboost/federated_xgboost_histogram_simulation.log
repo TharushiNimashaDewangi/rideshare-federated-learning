@@ -1,0 +1,29 @@
+2026-09-23 09:37:48,342  INFO     Loading dataset: ../Colab implementation/InteractiveSheet_2026-04-30_04_15_32.xlsx
+2026-09-23 09:37:48,769  INFO     Loaded 5000 rows. Class balance: {1: 3971, 0: 1029}
+2026-09-23 09:37:48,773  INFO     Train: 4000 rows | Test: 1000 rows
+2026-09-23 09:37:48,792  INFO     Client 0: 880 local rows (positive rate 0.55, age range 1-128 days)
+2026-09-23 09:37:48,792  INFO     Client 1: 1066 local rows (positive rate 0.67, age range 128-224 days)
+2026-09-23 09:37:48,793  INFO     Client 2: 1208 local rows (positive rate 0.76, age range 224-384 days)
+2026-09-23 09:37:48,793  INFO     Client 3: 800 local rows (positive rate 1.00, age range 386-743 days)
+2026-09-23 09:37:48,793  INFO     Client 4: 800 local rows (positive rate 1.00, age range 744-1094 days)
+2026-09-23 09:37:48,796  INFO     Training federated histogram-boosted model (5 clients, 50 trees, depth 4)...
+2026-09-23 09:37:48,811  INFO     Round  1 | acc=0.7940 f1=0.8852 roc_auc=0.9387
+2026-09-23 09:37:48,865  INFO     Round  5 | acc=0.8970 f1=0.9376 roc_auc=0.9528
+2026-09-23 09:37:48,933  INFO     Round 10 | acc=0.8950 f1=0.9332 roc_auc=0.9591
+2026-09-23 09:37:49,002  INFO     Round 15 | acc=0.8930 f1=0.9309 roc_auc=0.9632
+2026-09-23 09:37:49,073  INFO     Round 20 | acc=0.9000 f1=0.9356 roc_auc=0.9672
+2026-09-23 09:37:49,146  INFO     Round 25 | acc=0.9090 f1=0.9413 roc_auc=0.9700
+2026-09-23 09:37:49,221  INFO     Round 30 | acc=0.9090 f1=0.9414 roc_auc=0.9711
+2026-09-23 09:37:49,299  INFO     Round 35 | acc=0.9120 f1=0.9435 roc_auc=0.9724
+2026-09-23 09:37:49,381  INFO     Round 40 | acc=0.9130 f1=0.9443 roc_auc=0.9734
+2026-09-23 09:37:49,462  INFO     Round 45 | acc=0.9180 f1=0.9476 roc_auc=0.9742
+2026-09-23 09:37:49,541  INFO     Round 50 | acc=0.9170 f1=0.9471 roc_auc=0.9744
+2026-09-23 09:37:49,542  INFO     Federated final: {'accuracy': 0.917, 'precision': 0.9587, 'recall': 0.9358, 'f1': 0.9471, 'roc_auc': 0.9744, 'confusion_matrix': [[174, 32], [51, 743]], 'round': 50}
+2026-09-23 09:37:49,542  INFO     Training centralized baseline (same algorithm, unpartitioned data)...
+2026-09-23 09:37:49,557  INFO     Round  1 | acc=0.8360 f1=0.8877 roc_auc=0.9280
+2026-09-23 09:37:50,233  INFO     Round 50 | acc=0.8980 f1=0.9329 roc_auc=0.9733
+2026-09-23 09:37:50,234  INFO     Centralized (same algorithm): {'accuracy': 0.898, 'precision': 0.9766, 'recall': 0.8929, 'f1': 0.9329, 'roc_auc': 0.9733, 'confusion_matrix': [[189, 17], [85, 709]], 'round': 50}
+2026-09-23 09:37:50,258  INFO     Production XGBoost (reference): {'accuracy': 0.926, 'precision': 0.9604, 'recall': 0.9458, 'f1': 0.953, 'roc_auc': 0.9733, 'confusion_matrix': [[175, 31], [43, 751]]}
+2026-09-23 09:37:50,259  INFO     Wrote results_xgboost/metrics.json
+2026-09-23 09:37:51,933  INFO     Wrote results_xgboost/convergence.png and results_xgboost/comparison.png
+2026-09-23 09:37:51,933  INFO     Done.

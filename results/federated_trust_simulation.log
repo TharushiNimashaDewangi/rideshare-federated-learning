@@ -1,0 +1,20 @@
+2026-09-23 05:46:01,437  INFO     Loading dataset: /mnt/user-data/uploads/RP/Colab implementation/InteractiveSheet_2026-04-30_04_15_32.xlsx
+2026-09-23 05:46:02,176  INFO     Loaded 5000 rows. Class balance: {1: 3971, 0: 1029}
+2026-09-23 05:46:02,183  INFO     Train: 4000 rows | Test: 1000 rows
+2026-09-23 05:46:02,188  INFO     Client 0: 880 local rows (raw positive rate 0.55, age range 1-128 days)
+2026-09-23 05:46:02,190  INFO     Client 1: 1066 local rows (raw positive rate 0.67, age range 128-224 days)
+2026-09-23 05:46:02,191  INFO     Client 2: 1208 local rows (raw positive rate 0.76, age range 224-384 days)
+2026-09-23 05:46:02,192  INFO     Client 3: 810 local rows (raw positive rate 1.00, age range 386-743 days)
+2026-09-23 05:46:02,193  INFO     Client 4: 810 local rows (raw positive rate 1.00, age range 744-1094 days)
+2026-09-23 05:46:02,278  INFO     Round  1 | acc=0.5000 f1=0.5512 roc_auc=0.7538
+2026-09-23 05:46:02,575  INFO     Round  5 | acc=0.7920 f1=0.8519 roc_auc=0.9026
+2026-09-23 05:46:02,956  INFO     Round 10 | acc=0.8210 f1=0.8761 roc_auc=0.9248
+2026-09-23 05:46:03,348  INFO     Round 15 | acc=0.8370 f1=0.8887 roc_auc=0.9345
+2026-09-23 05:46:03,744  INFO     Round 20 | acc=0.8520 f1=0.9000 roc_auc=0.9459
+2026-09-23 05:46:04,099  INFO     Round 25 | acc=0.8700 f1=0.9134 roc_auc=0.9569
+2026-09-23 05:46:04,099  INFO     Federated final: {'round': 25, 'accuracy': 0.87, 'precision': 0.9689, 'recall': 0.864, 'f1': 0.9134, 'roc_auc': 0.9569, 'confusion_matrix': [[184, 22], [108, 686]]}
+2026-09-23 05:46:07,257  INFO     Centralized NN (same architecture): {'accuracy': 0.916, 'precision': 0.9837, 'recall': 0.9093, 'f1': 0.945, 'roc_auc': 0.9778, 'confusion_matrix': [[194, 12], [72, 722]]}
+2026-09-23 05:46:07,327  INFO     Production XGBoost (reference): {'accuracy': 0.926, 'precision': 0.9604, 'recall': 0.9458, 'f1': 0.953, 'roc_auc': 0.9733, 'confusion_matrix': [[175, 31], [43, 751]]}
+2026-09-23 05:46:07,328  INFO     Wrote /home/claude/fl_results/metrics.json
+2026-09-23 05:46:08,810  INFO     Wrote /home/claude/fl_results/convergence.png and /home/claude/fl_results/comparison.png
+2026-09-23 05:46:08,811  INFO     Done.
